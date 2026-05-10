@@ -3,9 +3,8 @@ pipeline {
     stages {
         stage('Clone Code') {
             steps {
-                git url: 'git@github.com:Sarumathiy_C_K/jenkins-ci-cd1.git',
-                    branch: 'main',
-                    credentialsId: 'github-ssh'
+                git url: 'https://github.com/Sarumathiy-C-K/jenkins-ci-cd1.git',
+                    branch: 'main'
             }
         }
         stage('Build') {
